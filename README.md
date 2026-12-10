@@ -1,50 +1,90 @@
-# My Portfolio
+# Ayush Kasera Portfolio
 
-A responsive, single-page developer portfolio built with React and Vite.
+A responsive, single-page developer portfolio preserving a minimalist dark visual identity while presenting personal projects, freelance experience, resume access, social profiles and contact options.
 
-Live website: [https://www.ayushkasera.com/](https://www.ayushkasera.com/)
+## Current planning state
 
-## Requirements
+- Repository branch: `docs/plan-portfolio-v2`
+- Release target: Portfolio v2.0.0
+- Migration target: Next.js App Router, strict TypeScript and automated testing
+- Migration implementation: not started; this repository is in planning/documentation phase
 
-- Node.js (current LTS recommended)
-- npm
+## Approved stack
 
-## Local development
+- Next.js App Router
+- React
+- TypeScript with strict mode
+- External CSS stylesheets
+- Lucide React
+- Vitest and React Testing Library
+- Playwright
+- ESLint and Prettier
+- GitHub Actions
+- Vercel Web Analytics
+- Vercel Speed Insights
 
-Install dependencies and start the Vite development server:
+Tailwind CSS, CSS-in-JS, animation libraries, Redux, Zustand, component libraries, databases and custom backend APIs are excluded.
 
-```sh
-npm install
-npm run dev
-```
+## Current application
 
-## Technology stack
+The existing production application is a single-page React and Vite application:
 
-- React and JavaScript
-- Vite
-- External CSS
-- Lucide React and lightweight SVG icons
+- Client-rendered application root
+- External CSS in `src/styles/`
+- Centralized content in `src/data/portfolio.js`
+- Reusable profile, resume, project, social, contact and footer components
+- Lucide React and lightweight custom SVG icons
 - Vercel Web Analytics and Speed Insights
+- Google Docs resume link
+- Contact email copy interaction
+- Permanent dark, 640px-centered layout
 
-Analytics provides supported aggregate reporting on the free Vercel Hobby plan. Custom click tracking is deferred because it is unavailable on that plan.
+## Section order
 
-## Checks and production build
+1. Profile and introduction
+2. Resume
+3. Personal projects
+4. Freelance experience
+5. Contact and social links
+6. Footer
 
-```sh
-npm run lint
-npm run build
-npm run preview
-```
+Personal projects and freelance projects must remain in separate sections.
 
-The production build is written to `dist/`. `npm run preview` serves that build locally.
+## Freelance Experience
 
-## Deployment
+The migration plan introduces a dedicated Freelance Experience section for FlyingAVA:
 
-1. Import the repository into Vercel.
-2. Select the Vite framework preset, build command `npm run build`, and output directory `dist`.
-3. Enable Web Analytics and Speed Insights in the Vercel project settings.
-4. `index.html` configures the production canonical URL, Open Graph URL, and absolute profile image URLs for Open Graph and X.
-5. The current social preview uses `public/profile-picture.webp`; a dedicated 1200 × 630 preview image is still needed to meet the design specification.
-6. Deploy through Vercel and verify analytics and metadata on the production domain.
+- Client industry: Engineering & Technology
+- Stack: Next.js, TypeScript, React, GitHub Actions
+- Status: Delivered and maintaining
+- Live website: https://www.flyingava.com
+- Repository: private; no repository link will be rendered
 
-No backend or environment variables are required by the current application.
+The section must support future freelance projects and must not render when no freelance projects exist. No private repository access or unapproved client assets are planned.
+
+## Migration documentation
+
+- [PRD.md](./PRD.md) - product scope and acceptance criteria
+- [DESIGN.md](./DESIGN.md) - preserved visual and interaction specification
+- [ARCHITECTURE.md](./ARCHITECTURE.md) - target architecture and migration details
+- [MIGRATION_PLAN.md](./MIGRATION_PLAN.md) - implementation phases, risks and verification
+- [AGENTS.md](./AGENTS.md) - concise repository-wide implementation guidance
+
+## Node and dependency policy
+
+Implementation should use one maintained Node.js LTS release consistently across local development, GitHub Actions and Vercel. Dependency versions will be selected as a mutually compatible stable set; the implementation will update the lockfile with `npm install` or `npm ci` and commit only the resulting reproducible dependency state.
+
+## Planned validation
+
+The implementation phase will require:
+
+- ESLint
+- Prettier verification
+- Strict TypeScript checking
+- Vitest unit tests
+- React Testing Library component tests
+- Next.js production build
+- Playwright end-to-end tests
+- Desktop and mobile visual and interaction verification
+
+No implementation, dependency installation or generated migration code is part of the current planning task.

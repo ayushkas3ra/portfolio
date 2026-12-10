@@ -2,144 +2,127 @@
 
 ## 1. Design Philosophy
 
-The portfolio should feel minimal, modern, professional and personal.
-
-Design inspirations:
-- Linear
-- Vercel
-- Linktree
+Preserve the existing minimal, modern, professional portfolio without redesigning it.
 
 Core principles:
-- Content-first design.
-- Monochrome visual identity.
-- Clear visual hierarchy.
-- Generous whitespace.
-- Mobile-first responsiveness.
-- Subtle interactions.
-- Performance-first implementation.
+
+- Content-first
+- Monochrome dark visual identity
+- Clear hierarchy
+- Generous whitespace
+- Mobile-first responsiveness
+- Subtle native interactions
+- Performance-first implementation
 
 ## 2. Color Palette
 
 | Token | Value | Usage |
 |---|---|---|
-| Background | #101010 | Page background |
-| Surface | #1B1B1B | Project cards |
-| Surface Hover | #242424 | Interactive surfaces |
-| Border | #303030 | Card borders |
-| Primary Text | #FAFAFA | Headings |
-| Secondary Text | #A3A3A3 | Descriptions |
-| Primary Button | #FAFAFA | Resume button |
-| Button Text | #101010 | Primary button text |
-| Focus | #93C5FD | Keyboard focus indicator |
+| Background | `#101010` | Page background |
+| Surface | `#1B1B1B` | Project cards |
+| Surface Hover | `#242424` | Interactive surfaces |
+| Border | `#303030` | Card borders |
+| Primary Text | `#FAFAFA` | Headings and primary button |
+| Secondary Text | `#A3A3A3` | Descriptions and metadata |
+| Button Text | `#101010` | Resume button text |
+| Focus | `#93C5FD` | Keyboard focus |
 
-The website will use a permanent dark theme.
+The permanent dark theme remains unchanged.
 
 ## 3. Typography
 
-Font family:
-- System font stack.
-- No external font requests.
+Use the existing system-font stack. Do not introduce externally hosted fonts during migration.
 
-Typography scale:
-- Name: 32px, weight 700.
-- Professional title: 15px, weight 500.
-- Section headings: 12px, weight 600.
-- Project titles: 16px, weight 600.
-- Descriptions: 14px, weight 400.
-- Footer: 12px, weight 400.
+- Name: 32px, 700
+- Professional title: 15px, 500
+- Section headings: 12px, 600, uppercase
+- Project titles: 16px, 600
+- Project descriptions: 14px, 400
+- Footer: 12px, 400
 
-Use responsive typography where necessary.
+Preserve fluid mobile name sizing and existing line heights.
 
 ## 4. Layout
 
-- Single-column layout.
-- Horizontally centered container.
-- Maximum content width: 640px.
-- Minimum horizontal page padding: 20px.
-- Desktop top spacing: 64px.
-- Mobile top spacing: 40px.
-- Natural vertical scrolling.
-- No fixed navigation bar.
-- No horizontal overflow.
+- Single-column layout
+- Horizontally centered container
+- Maximum content width: 640px
+- Minimum horizontal page padding: 20px
+- Desktop top padding: 64px
+- Mobile top padding: 40px
+- Natural vertical scrolling
+- No fixed navigation
+- No horizontal overflow
 
-## 5. Page Sections
+## 5. Section Design
 
 ### 5.1 Profile
 
-- Centered profile photograph.
-- Rounded-square image.
-- Image dimensions: approximately 112 × 112px.
-- Border radius: 16px.
-- Thin neutral border.
-- Optimized WebP image.
-- Full name.
-- Professional title.
-- Short personal introduction.
-
-Suggested title:
-Full-stack & AI Developer
-
-Suggested introduction:
-Building software, exploring AI, and turning ideas into reality.
+- Centered 112px rounded-square WebP image
+- 16px border radius
+- Thin neutral border
+- Name, professional title and introduction
+- High-priority image loading
 
 ### 5.2 Resume
 
-- Full-width primary button.
-- White background.
-- Dark text.
-- Document icon on the left.
-- External-link arrow on the right.
-- Minimum height: 48px.
-- Border radius: 10px.
-- Google Docs resume opens on demand in a new tab.
+- Full-width 48px minimum-height button
+- Light primary background and dark text
+- Document icon and external-link arrow
+- 10px radius
+- 150ms hover transition and 100ms press transition
 
-### 5.3 Featured Projects
+### 5.3 Personal Projects
 
-- Section heading.
-- Vertically stacked project cards.
-- Dark surface background.
-- Subtle border.
-- Border radius: 12px.
-- Internal padding: 16px.
-- Project name and description.
-- Technology stack labels.
-- Optional project status.
-- GitHub and live demo links where available.
+- Uppercase "Featured projects" section heading or equivalent existing heading
+- Vertically stacked cards
+- 12px card radius
+- 16px internal padding
+- Name, description, technology tags and conditional status
+- Public repository and live links only
+- Cards remain above Freelance Experience
 
-Initial projects:
-- IBDB.
-- ChatPersona.
-- Countdown to Secret Wars.
+### 5.4 Freelance Experience
 
-Unfinished projects must be clearly marked as in development. Unavailable links must not be displayed.
+- Dedicated section below Personal Projects
+- Reuse the existing project card visual language
+- Heading: "Freelance experience"
+- FlyingAVA project name
+- Client industry
+- Approved description
+- Technology stack tags
+- "Delivered and maintaining" status
+- Live website link
+- No repository link
+- No empty section when the freelance list is empty
 
-### 5.4 Social Links
+The existing visual identity must not be altered to make client work visually dominant.
 
-- GitHub.
-- X.
-- LinkedIn.
-- Centered horizontal icon layout.
-- Accessible labels.
-- Minimum interactive target size: 44px.
-- No duplicate social buttons.
+### 5.5 Social Links
 
-### 5.5 Contact
+- GitHub, X and LinkedIn
+- Horizontally centered
+- 44px square targets
+- Accessible labels
+- Subtle hover and press effects
 
-- Professional contact link.
-- Copy email button.
-- Temporary confirmation after copying.
-- No contact form.
-- No private personal contact details.
+### 5.6 Contact
 
-### 5.6 Footer
+- Professional email link
+- Copy button
+- Temporary status feedback
+- 44px minimum target height
+- No contact form
 
-- Minimal muted text.
-- Optional copyright year.
-- No unnecessary branding or decorative elements.
+### 5.7 Footer
 
-## 6. Spacing System
+- Minimal muted text
+- Existing footer note
+- No decorative elements
 
-Use a consistent spacing scale:
+## 6. Spacing and Breakpoints
+
+Spacing scale:
 
 - 4px
 - 8px
@@ -150,73 +133,67 @@ Use a consistent spacing scale:
 - 48px
 - 64px
 
-## 7. Responsive Breakpoints
+Breakpoints:
 
-- Mobile: below 480px.
-- Tablet: 480px to 767px.
-- Desktop: 768px and above.
+- Mobile: below 480px
+- Tablet: 480px to 767px
+- Desktop: 768px and above
 
-The layout remains single-column across all screen sizes.
+No separate desktop layout should replace the single-column structure.
 
-Use fluid widths and a maximum-width container rather than separate mobile and desktop layouts.
+## 7. Interactions
 
-## 8. Animations and Interactions
+- Profile entrance: 300ms
+- Project card entrance: 250ms
+- Button/card/link hover: 150ms
+- Press feedback: 100ms
+- No artificial loading delay
+- No full-page loading screen
+- Respect `prefers-reduced-motion`
+- Reduced-motion rules must disable meaningful animation rather than require JavaScript detection
 
-- Profile entrance: 300ms.
-- Project card entrance: 250ms.
-- Button hover: 150ms.
-- Button press: 100ms.
-- Social icon hover: 150ms.
+## 8. Accessibility
 
-Use CSS transitions and keyframes.
+- Semantic header, main, sections, nav and footer
+- Skip link
+- Visible keyboard focus
+- Descriptive image alternative text
+- Accessible icon labels
+- WCAG-compliant contrast
+- Minimum 44px touch targets
+- External links that communicate new-tab behavior
+- Copy-email status announced politely
 
-Animations must not block content or delay interaction.
+## 9. Assets
 
-Respect prefers-reduced-motion.
+- Preserve the existing WebP profile image.
+- Preserve the existing favicon.
+- Use the existing profile image for social preview metadata unless a specifically approved 1200x630 asset is introduced.
+- Use lightweight Lucide and SVG icons.
+- Do not introduce external fonts or decorative media.
 
-No loading spinner.
-No artificial loading delay.
-No animation libraries.
-
-## 9. Accessibility
-
-- Semantic HTML elements.
-- Visible keyboard focus states.
-- Accessible icon labels.
-- Sufficient color contrast.
-- Descriptive image alternative text.
-- Keyboard-accessible interactions.
-- Minimum 44px interactive touch targets.
-
-## 10. Asset Guidelines
-
-- Profile image: WebP, preferably below 50 KB.
-- Icons: lightweight SVG.
-- Favicon: SVG.
-- Social preview image: 1200 × 630px.
-- Avoid unnecessary decorative images.
-- Avoid externally hosted fonts.
-
-## 11. Design Restrictions
+## 10. Restrictions
 
 Do not introduce:
-- Excessive gradients.
-- Glassmorphism.
-- Animated particles.
-- Background videos.
-- Skill progress bars.
-- Carousels.
-- Full-page loading screens.
-- Heavy UI libraries.
-- Tailwind CSS.
 
-## 12. Definition of Done
+- Visual redesign
+- Additional pages or routes
+- Gradients or glass effects
+- Animated particles
+- Background video
+- Skill bars
+- Carousels
+- Heavy UI libraries
+- Tailwind CSS
+- Motion or animation libraries
 
-- Consistent monochrome visual identity.
-- Responsive layout across mobile, tablet and desktop.
-- All links and interactions functional.
-- No horizontal overflow.
-- Accessible keyboard navigation.
-- Smooth, non-blocking animations.
-- Optimized visual assets.
-- Production-ready design.
+## 11. Definition of Done
+
+- Existing visual identity remains consistent.
+- All existing sections and links remain available.
+- Freelance Experience follows Personal Projects.
+- FlyingAVA uses only approved content.
+- No private repository or unapproved client asset is displayed.
+- Mobile, tablet and desktop layouts remain stable.
+- Keyboard and reduced-motion behavior pass checks.
+- Animations remain fast and non-blocking.
