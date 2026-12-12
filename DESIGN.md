@@ -31,13 +31,14 @@ The permanent dark theme remains unchanged.
 
 ## 3. Typography
 
-Use the existing system-font stack. Do not introduce externally hosted fonts during migration.
+Use the existing system-font stack. Do not introduce externally hosted fonts.
 
 - Name: 32px, 700
 - Professional title: 15px, 500
 - Section headings: 12px, 600, uppercase
 - Project titles: 16px, 600
 - Project descriptions: 14px, 400
+- Project metadata: 12px, 400
 - Footer: 12px, 400
 
 Preserve fluid mobile name sizing and existing line heights.
@@ -74,7 +75,7 @@ Preserve fluid mobile name sizing and existing line heights.
 
 ### 5.3 Personal Projects
 
-- Uppercase "Featured projects" section heading or equivalent existing heading
+- Uppercase "Featured projects" section heading
 - Vertically stacked cards
 - 12px card radius
 - 16px internal padding
@@ -84,7 +85,7 @@ Preserve fluid mobile name sizing and existing line heights.
 
 ### 5.4 Freelance Experience
 
-- Dedicated section below Personal Projects
+- Dedicated section immediately below Personal Projects
 - Reuse the existing project card visual language
 - Heading: "Freelance experience"
 - FlyingAVA project name
@@ -168,7 +169,6 @@ No separate desktop layout should replace the single-column structure.
 
 - Preserve the existing WebP profile image.
 - Preserve the existing favicon.
-- Use the existing profile image for social preview metadata unless a specifically approved 1200x630 asset is introduced.
 - Use lightweight Lucide and SVG icons.
 - Do not introduce external fonts or decorative media.
 

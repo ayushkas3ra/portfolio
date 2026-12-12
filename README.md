@@ -2,39 +2,34 @@
 
 A responsive, single-page developer portfolio preserving a minimalist dark visual identity while presenting personal projects, freelance experience, resume access, social profiles and contact options.
 
-## Current planning state
+## Release
 
-- Repository branch: `docs/plan-portfolio-v2`
-- Release target: Portfolio v2.0.0
-- Migration target: Next.js App Router, strict TypeScript and automated testing
-- Migration implementation: not started; this repository is in planning/documentation phase
+- Version: v1.1.0
+- Status: stable
+- Architecture: React + Vite with JavaScript
 
-## Approved stack
+The planned Next.js and TypeScript migration has been cancelled. The project remains on its existing React, JavaScript, Vite, external CSS and Oxlint stack.
 
-- Next.js App Router
+## Stack
+
 - React
-- TypeScript with strict mode
+- JavaScript (JSX)
+- Vite
 - External CSS stylesheets
-- Lucide React
-- Vitest and React Testing Library
-- Playwright
-- ESLint and Prettier
-- GitHub Actions
-- Vercel Web Analytics
-- Vercel Speed Insights
-
-Tailwind CSS, CSS-in-JS, animation libraries, Redux, Zustand, component libraries, databases and custom backend APIs are excluded.
-
-## Current application
-
-The existing production application is a single-page React and Vite application:
-
-- Client-rendered application root
-- External CSS in `src/styles/`
-- Centralized content in `src/data/portfolio.js`
-- Reusable profile, resume, project, social, contact and footer components
+- Native CSS animations
 - Lucide React and lightweight custom SVG icons
+- Oxlint
 - Vercel Web Analytics and Speed Insights
+
+Tailwind CSS, CSS-in-JS, animation libraries, state libraries, component libraries, databases and custom backend APIs are excluded.
+
+## Application
+
+- Client-rendered application root in `src/main.jsx`
+- Page composition in `src/App.jsx`
+- External CSS in `src/styles/`
+- Centralized data in `src/data/portfolio.js`
+- Reusable profile, resume, project, freelance, social, contact and footer components
 - Google Docs resume link
 - Contact email copy interaction
 - Permanent dark, 640px-centered layout
@@ -48,43 +43,31 @@ The existing production application is a single-page React and Vite application:
 5. Contact and social links
 6. Footer
 
-Personal projects and freelance projects must remain in separate sections.
+Personal projects and freelance projects remain in separate sections. The Freelance Experience section renders only when freelance items exist.
 
 ## Freelance Experience
 
-The migration plan introduces a dedicated Freelance Experience section for FlyingAVA:
+FlyingAVA is presented with:
 
 - Client industry: Engineering & Technology
+- Description: A performance-focused corporate website built with Next.js, featuring five responsive pages and comprehensive SEO infrastructure.
 - Stack: Next.js, TypeScript, React, GitHub Actions
 - Status: Delivered and maintaining
 - Live website: https://www.flyingava.com
-- Repository: private; no repository link will be rendered
+- Repository: private; no repository link is stored or rendered
 
-The section must support future freelance projects and must not render when no freelance projects exist. No private repository access or unapproved client assets are planned.
+## Scripts
 
-## Migration documentation
+```bash
+npm run dev      # start the Vite development server
+npm run lint     # run Oxlint
+npm run build    # create a production build
+npm run preview  # preview the production build
+```
 
-- [PRD.md](./PRD.md) - product scope and acceptance criteria
-- [DESIGN.md](./DESIGN.md) - preserved visual and interaction specification
-- [ARCHITECTURE.md](./ARCHITECTURE.md) - target architecture and migration details
-- [MIGRATION_PLAN.md](./MIGRATION_PLAN.md) - implementation phases, risks and verification
-- [AGENTS.md](./AGENTS.md) - concise repository-wide implementation guidance
+## Documentation
 
-## Node and dependency policy
-
-Implementation should use one maintained Node.js LTS release consistently across local development, GitHub Actions and Vercel. Dependency versions will be selected as a mutually compatible stable set; the implementation will update the lockfile with `npm install` or `npm ci` and commit only the resulting reproducible dependency state.
-
-## Planned validation
-
-The implementation phase will require:
-
-- ESLint
-- Prettier verification
-- Strict TypeScript checking
-- Vitest unit tests
-- React Testing Library component tests
-- Next.js production build
-- Playwright end-to-end tests
-- Desktop and mobile visual and interaction verification
-
-No implementation, dependency installation or generated migration code is part of the current planning task.
+- [PRD.md](./PRD.md) - product scope and requirements
+- [DESIGN.md](./DESIGN.md) - visual and interaction specification
+- [ARCHITECTURE.md](./ARCHITECTURE.md) - application architecture and conventions
+- [AGENTS.md](./AGENTS.md) - repository-wide implementation guidance

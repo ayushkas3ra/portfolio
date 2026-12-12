@@ -53,6 +53,22 @@ export const portfolio = {
       // },
     ],
   },
+  freelance: {
+    heading: 'Freelance experience',
+    items: [
+      {
+        name: 'FlyingAVA',
+        description:
+          'A performance-focused corporate website built with Next.js, featuring five responsive pages and comprehensive SEO infrastructure.',
+        clientIndustry: 'Engineering & Technology',
+        technologies: ['Next.js', 'TypeScript', 'React', 'GitHub Actions'],
+        status: 'Delivered and maintaining',
+        demoUrl: 'https://www.flyingava.com',
+        demoLabel: 'Live website',
+        repositoryVisibility: 'private',
+      },
+    ],
+  },
   socialLinks: [
     { label: 'GitHub', href: 'https://github.com/ayushkas3ra', icon: 'github' },
     { label: 'X', href: 'https://x.com/ayushkas3ra', icon: 'x' },
