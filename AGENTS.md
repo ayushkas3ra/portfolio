@@ -4,7 +4,7 @@
 
 Use React, JavaScript (JSX), Vite, external CSS, native CSS animations, Lucide React and Oxlint. See [ARCHITECTURE.md](./ARCHITECTURE.md) and [PRD.md](./PRD.md) for the approved structure and requirements. The Next.js and TypeScript migration is cancelled; do not reintroduce it.
 
-Keep the single-page application composed in `src/App.jsx`. Keep project data centralized in `src/data/portfolio.js`. Preserve the approved section order: Profile, Resume, Personal Projects, Freelance Experience, Contact/Social Links, Footer.
+Keep the single-page application composed in `src/App.jsx`. Keep content centralized in `src/data/portfolio.js`. Preserve the approved section order: Profile (with availability indicator), Resume, Personal Projects, Freelance Experience, Work Experience, Technical Skills, Education, Currently Building, Contact/Social Links, Footer. Hide new sections when their data is empty.
 
 ## Styling
 

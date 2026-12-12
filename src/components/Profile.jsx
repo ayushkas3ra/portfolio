@@ -11,6 +11,12 @@ export function Profile({ profile }) {
       />
       <h1 className="profile__name">{profile.name || profile.title}</h1>
       {profile.name && <p className="profile__title">{profile.title}</p>}
+      {profile.availability?.visible && profile.availability.text && (
+        <p className="profile__availability">
+          <span className="profile__availability-dot" aria-hidden="true" />
+          {profile.availability.text}
+        </p>
+      )}
       <p className="profile__introduction">{profile.introduction}</p>
     </header>
   )

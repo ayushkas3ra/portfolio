@@ -1,5 +1,7 @@
 # Design Specification
 
+Current release: v1.2.0.
+
 ## 1. Design Philosophy
 
 Preserve the existing minimal, modern, professional portfolio without redesigning it.
@@ -38,8 +40,9 @@ Use the existing system-font stack. Do not introduce externally hosted fonts.
 - Section headings: 12px, 600, uppercase
 - Project titles: 16px, 600
 - Project descriptions: 14px, 400
-- Project metadata: 12px, 400
-- Footer: 12px, 400
+- Project metadata and availability label: 12px, 400
+- Skill category labels: 12px, 600
+- Footer: 12px, 400; last updated date: 11px, 400
 
 Preserve fluid mobile name sizing and existing line heights.
 
@@ -64,6 +67,8 @@ Preserve fluid mobile name sizing and existing line heights.
 - Thin neutral border
 - Name, professional title and introduction
 - High-priority image loading
+- Static green availability dot with secondary-text label below the title
+- No continuous animation
 
 ### 5.2 Resume
 
@@ -99,7 +104,40 @@ Preserve fluid mobile name sizing and existing line heights.
 
 The existing visual identity must not be altered to make client work visually dominant.
 
-### 5.5 Social Links
+### 5.5 Work Experience
+
+- Dedicated section below Freelance Experience
+- Reuse the existing project card visual language
+- Role as the card title
+- Period as the status pill
+- Organization and type as muted metadata
+- No invented responsibilities, achievements or company links
+- No empty section when the list is empty
+
+### 5.6 Technical Skills
+
+- Compact grouped technology tags
+- Category label above each tag group
+- Reuse the existing technology tag styling
+- No percentages, proficiency bars or external logos
+- No empty section when the list is empty
+
+### 5.7 Education
+
+- Reuse the existing project card visual language
+- Degree as the card title
+- Graduation year as the status pill
+- Major and university as muted metadata
+- No invented dates, grades or achievements
+- No empty section when the list is empty
+
+### 5.8 Currently Building
+
+- Reuse the existing project card visual language
+- Project name, manually configured status and description
+- No empty section when the list is empty
+
+### 5.9 Social Links
 
 - GitHub, X and LinkedIn
 - Horizontally centered
@@ -107,7 +145,7 @@ The existing visual identity must not be altered to make client work visually do
 - Accessible labels
 - Subtle hover and press effects
 
-### 5.6 Contact
+### 5.10 Contact
 
 - Professional email link
 - Copy button
@@ -115,11 +153,13 @@ The existing visual identity must not be altered to make client work visually do
 - 44px minimum target height
 - No contact form
 
-### 5.7 Footer
+### 5.11 Footer
 
 - Minimal muted text
 - Existing footer note
+- Subtle last updated date on a second line
 - No decorative elements
+- No dynamically generated current date
 
 ## 6. Spacing and Breakpoints
 
@@ -192,6 +232,7 @@ Do not introduce:
 - Existing visual identity remains consistent.
 - All existing sections and links remain available.
 - Freelance Experience follows Personal Projects.
+- Work Experience, Technical Skills, Education and Currently Building follow Freelance Experience in the approved order.
 - FlyingAVA uses only approved content.
 - No private repository or unapproved client asset is displayed.
 - Mobile, tablet and desktop layouts remain stable.

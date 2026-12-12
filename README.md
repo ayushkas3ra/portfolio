@@ -4,7 +4,7 @@ A responsive, single-page developer portfolio preserving a minimalist dark visua
 
 ## Release
 
-- Version: v1.1.0
+- Version: v1.2.0
 - Status: stable
 - Architecture: React + Vite with JavaScript
 
@@ -36,14 +36,27 @@ Tailwind CSS, CSS-in-JS, animation libraries, state libraries, component librari
 
 ## Section order
 
-1. Profile and introduction
+1. Profile and introduction with availability indicator
 2. Resume
 3. Personal projects
 4. Freelance experience
-5. Contact and social links
-6. Footer
+5. Work experience
+6. Technical skills
+7. Education
+8. Currently building
+9. Contact and social links
+10. Footer with last updated date
 
-Personal projects and freelance projects remain in separate sections. The Freelance Experience section renders only when freelance items exist.
+Personal projects and freelance projects remain in separate sections. New sections render only when their data is present.
+
+## Profile content
+
+- Availability: "Open to opportunities" (visibility and text configurable in `src/data/portfolio.js`)
+- Skills grouped by Frontend, Backend, Databases, AI & LLM, Testing, Developer Tools and AI-assisted Development
+- Education: B.Tech in Computer Science and Engineering, Dr. A.P.J. Abdul Kalam Technical University, Lucknow, 2026
+- Currently building: ChatPersona and Countdown to Secret Wars
+- Work experience: Web Developer Intern at InternCircle, Nov 2026 – Dec 2026
+- Footer: static last updated date stored in `src/data/portfolio.js`
 
 ## Freelance Experience
 
