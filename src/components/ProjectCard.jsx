@@ -14,7 +14,11 @@ function RepositoryIcon() {
 export function ProjectCard({ project }) {
   const links = [
     { label: 'Source code', href: project.repositoryUrl, icon: RepositoryIcon },
-    { label: 'Live demo', href: project.demoUrl, icon: ArrowUpRight },
+    {
+      label: project.demoLabel || 'Live demo',
+      href: project.demoUrl,
+      icon: ArrowUpRight,
+    },
   ].filter(
     (link) => typeof link.href === 'string' && link.href.trim().length > 0,
   )
@@ -27,6 +31,9 @@ export function ProjectCard({ project }) {
           <span className="project-card__status">{project.status}</span>
         )}
       </div>
+      {project.clientIndustry && (
+        <p className="project-card__industry">{project.clientIndustry}</p>
+      )}
       {project.description && (
         <p className="project-card__description">{project.description}</p>
       )}
