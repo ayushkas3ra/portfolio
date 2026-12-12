@@ -37,15 +37,16 @@ export function ProjectCard({ project }) {
       {project.description && (
         <p className="project-card__description">{project.description}</p>
       )}
-      {project.technologies.length > 0 && (
-        <ul className="project-card__technologies" aria-label="Technologies">
-          {project.technologies.map((technology) => (
-            <li className="technology-tag" key={technology}>
-              {technology}
-            </li>
-          ))}
-        </ul>
-      )}
+      {Array.isArray(project.technologies) &&
+        project.technologies.length > 0 && (
+          <ul className="project-card__technologies" aria-label="Technologies">
+            {project.technologies.map((technology) => (
+              <li className="technology-tag" key={technology}>
+                {technology}
+              </li>
+            ))}
+          </ul>
+        )}
       {links.length > 0 && (
         <div className="project-card__links">
           {links.map(({ label, href, icon: Icon }) => (

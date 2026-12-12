@@ -52,6 +52,23 @@
   line-height: 1.5;
 }
 
+.profile__availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 10px 0 0;
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.profile__availability-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4ade80;
+}
+
 .profile__introduction {
   max-width: 38ch;
   margin: 12px 0 0;
@@ -196,6 +213,28 @@
   line-height: 1.4;
 }
 
+.skills__groups {
+  display: grid;
+  gap: 16px;
+}
+
+.skills__category {
+  margin: 0 0 8px;
+  color: var(--color-text-primary);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.skills__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
 .project-card__links {
   display: flex;
   flex-wrap: wrap;
@@ -324,6 +363,17 @@
   text-align: center;
 }
 
+.footer__note,
+.footer__updated {
+  margin: 0;
+}
+
+.footer__updated {
+  margin-top: 4px;
+  font-size: 11px;
+  opacity: 0.8;
+}
+
 .entrance {
   animation: entrance 300ms ease both;
 }
@@ -331,6 +381,10 @@
 .resume-button,
 .projects,
 .freelance,
+.work-experience,
+.skills,
+.education,
+.currently-building,
 .social-links,
 .contact,
 .footer {

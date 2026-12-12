@@ -6,6 +6,8 @@ The portfolio is a lightweight, client-rendered single-page application built wi
 
 The application does not use a database, CMS, backend API, authentication or server-side state. The Next.js and TypeScript migration is cancelled; do not reintroduce it.
 
+Current release: v1.2.0.
+
 ## 2. Technology Stack
 
 - React
@@ -31,6 +33,10 @@ portfolio/
 │   │   ├── ResumeButton.jsx
 │   │   ├── Projects.jsx
 │   │   ├── FreelanceExperience.jsx
+│   │   ├── WorkExperience.jsx
+│   │   ├── Skills.jsx
+│   │   ├── Education.jsx
+│   │   ├── CurrentlyBuilding.jsx
 │   │   ├── ProjectCard.jsx
 │   │   ├── SocialLinks.jsx
 │   │   ├── Contact.jsx
@@ -52,18 +58,36 @@ portfolio/
 ## 4. Component Architecture
 
 - `App`: Composes the page in the approved section order and mounts analytics.
-- `Profile`: Renders identity, title, introduction and profile image.
+- `Profile`: Renders identity, title, introduction, profile image and the configurable availability indicator.
 - `ResumeButton`: Renders the external resume destination.
 - `Projects`: Renders personal projects only.
 - `FreelanceExperience`: Renders freelance projects and returns `null` when the list is empty.
-- `ProjectCard`: Shared card for personal and freelance project data.
+- `WorkExperience`: Renders work experience entries and returns `null` when the list is empty.
+- `Skills`: Renders grouped technology tags and returns `null` when no groups exist.
+- `Education`: Renders education entries and returns `null` when the list is empty.
+- `CurrentlyBuilding`: Renders currently building entries through `ProjectCard` and returns `null` when the list is empty.
+- `ProjectCard`: Shared card for personal, freelance and currently building data.
 - `SocialLinks`: Renders the available social destinations.
 - `Contact`: Handles the email link and browser-only clipboard copy interaction.
-- `Footer`: Renders the footer note.
+- `Footer`: Renders the footer note and the static last updated date.
+
+The composed order is Profile, Resume, Personal Projects, Freelance Experience, Work Experience, Technical Skills, Education, Currently Building, Social Links and Contact, Footer.
 
 ## 5. Data Model
 
-Content is centralized in `src/data/portfolio.js` and passed to components through props. The `portfolio` object contains `profile`, `resumeUrl`, `projects`, `freelance`, `socialLinks`, `contact` and `footer`.
+Content is centralized in `src/data/portfolio.js` and passed to components through props. The `portfolio` object contains `profile`, `resumeUrl`, `projects`, `freelance`, `workExperience`, `skills`, `education`, `currentlyBuilding`, `socialLinks`, `contact` and `footer`.
+
+Profile fields include `name`, `title`, `introduction`, `image`, `imageAlt` and `availability`. Availability has a `visible` boolean and a `text` string; the indicator renders only when both are present.
+
+Work experience entries contain `role`, `organization`, `period` and `type`.
+
+Skills groups contain a `category` and an `items` array of technology names.
+
+Education entries contain `degree`, `major`, `university` and `graduationYear`.
+
+Currently building entries contain `name`, `status` and `description`.
+
+`footer` contains `note` and a static `lastUpdated` ISO date string. The footer formats that date for display and never substitutes the current date.
 
 Project fields:
 
@@ -81,7 +105,9 @@ Rules:
 - Never store a private repository URL. FlyingAVA sets `repositoryVisibility: 'private'` and has no `repositoryUrl`.
 - A repository link renders only when `repositoryUrl` is a non-empty string.
 - A live link renders only when `demoUrl` is a non-empty string.
-- The Freelance Experience section renders only when `freelance.items` is non-empty.
+- The Freelance Experience, Work Experience, Education and Currently Building sections render only when their `items` array is non-empty.
+- The Technical Skills section renders only when `skills.groups` is non-empty.
+- `CurrentlyBuilding` reuses `ProjectCard`; entries may omit `technologies`, and the card renders the tag list only when technologies are present.
 
 ## 6. Rendering
 
@@ -94,6 +120,9 @@ Rules:
 - 640px maximum content width
 - Responsive top spacing of 40px, 52px and 64px
 - 12px project card radius and 16px internal padding
+- Work experience, education and currently building reuse the project card styles
+- Skill tags reuse the existing technology tag styles
+- Static green availability dot with no continuous animation
 - Native entrance, hover and press animations
 - Reduced-motion support
 - Minimum 44px interactive targets
